@@ -1,1 +1,1 @@
-@ 2017 Bhanuchander                   https://bhanuchander210.github.io/
+@ 2017 Bhanuchander                                    [Link](https://bhanuchander210.github.io/)
